@@ -3,6 +3,8 @@
 A Streamlit demo that predicts crop yield (t/ha) for Indian states from crop records and daily weather indices.
 It is a state-level research demo, not advice for individual farms.
 
+![Animated illustration of crop growth and a changing yield estimate](assets/crop-yield-animation.gif)
+
 ## Setup on Windows
 
 You need Python 3.12 from python.org. Keep the `app` folder next to `data` and `src`, because it reads from both.
