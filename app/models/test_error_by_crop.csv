@@ -1,0 +1,54 @@
+Crop,Test_records,MAE_model,MAE_baseline
+Arecanut,20,0.5377,0.5365
+Arhar/Tur,83,0.2025,0.2283
+Bajra,82,0.3041,0.3728
+Banana,35,11.5258,12.021
+Barley,43,0.3307,0.4465
+Black pepper,22,0.2871,0.428
+Cardamom,9,0.0521,0.0221
+Cashewnut,24,0.2943,0.2936
+Castor seed,49,0.1745,0.1967
+Coriander,31,0.2475,0.2979
+Cotton(lint),68,0.5144,0.6365
+Cowpea(Lobia),46,0.2015,0.1592
+Dry chillies,60,1.6731,1.9312
+Garlic,41,1.7341,2.1265
+Ginger,51,2.6537,2.5028
+Gram,73,0.213,0.2907
+Groundnut,119,0.3327,0.4782
+Guar seed,12,0.064,0.1337
+Horse-gram,64,0.1526,0.1655
+Jowar,80,0.2802,0.2991
+Jute,24,1.8839,2.5133
+Khesari,11,0.1656,0.0937
+Linseed,43,0.1328,0.1473
+Maize,155,0.573,0.8301
+Masoor,55,0.1448,0.1787
+Mesta,29,1.2141,1.4155
+Moong(Green Gram),126,0.1256,0.1626
+Moth,16,0.2059,0.2043
+Niger seed,32,0.0894,0.0692
+Onion,79,7.1255,7.2769
+Other  Rabi pulses,62,0.2043,0.2254
+Other Cereals,42,0.301,0.3938
+Other Kharif pulses,64,0.1932,0.2153
+Other Summer Pulses,6,0.151,0.186
+Peas & beans (Pulses),61,0.326,0.3682
+Potato,105,2.4302,3.0425
+Ragi,81,0.2429,0.289
+Rapeseed &Mustard,80,0.1558,0.2
+Rice,186,0.3168,0.4935
+Safflower,28,0.1527,0.1197
+Sannhamp,18,0.423,0.3021
+Sesamum,115,0.142,0.1361
+Small millets,81,0.1772,0.2142
+Soyabean,64,0.2446,0.244
+Sugarcane,76,10.9266,9.5441
+Sunflower,78,0.3531,0.3361
+Sweet potato,48,3.2381,3.1726
+Tapioca,33,3.3373,3.1244
+Tobacco,59,0.6109,0.8211
+Turmeric,53,1.933,2.0614
+Urad,129,0.1371,0.1803
+Wheat,80,0.3091,0.4035
+other oilseeds,34,0.3888,0.3377
